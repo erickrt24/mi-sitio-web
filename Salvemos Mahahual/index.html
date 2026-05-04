@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salvemos Mahahual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#presentacion" class="nav-btn">Presentación</a></li>
+                <li><a href="#objetivo" class="nav-btn">Nuestro objetivo y ONG</a></li>
+                <li><a href="#carrusel" class="nav-btn">Carrusel de imágenes</a></li>
+                <li><a href="#peticion" class="nav-btn">Firma la petición</a></li>
+                <li><a href="#contacto" class="nav-btn">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+       <!-- Solo la sección de Presentación llevará el fondo -->
+<section id="presentacion" class="section hero-fondo">
+    <div class="overlay"> <!-- Añadimos un contenedor para mejorar la legibilidad -->
+        <h1 class="alerta-titulo">¡SALVEMOS MAHAHUAL!</h1>
+        <h2 class="subtitulo-emocional">Royal Caribbean podría cambiar este lugar para siempre</h2>
+        <p class="texto-presentacion">Somos un colectivo ciudadano multidisciplinario conformado por habitantes locales, guías de buceo, científicos, defensores del medio ambiente y miembros de la comunidad de Mahahual. Nos define el amor por nuestra identidad como pueblo pesquero y nuestra responsabilidad como guardianes de uno de los últimos bastiones conservados del Caribe Mexicano.</p>
+    </div>
+</section>
+        <!-- Sección Objetivo -->
+        <section id="objetivo" class="section">
+            <h2>Nuestro Objetivo y ONG</h2>
+            <div class="objetivos-grid">
+                <div class="objetivo-item">
+                    <h3>1. Proteger los arrecifes de coral</h3>
+                    <p>Mahahual forma parte del sistema arrecifal mesoamericano, uno de los más importantes del mundo. Estos arrecifes albergan miles de especies marinas y protegen las costas de huracanes.</p>
+                </div>
+                <div class="objetivo-item">
+                    <h3>2. Combatir la contaminación y plásticos</h3>
+                    <p>Reducimos residuos mediante campañas de limpieza y educación ambiental para proteger a tortugas, peces y aves de la ingesta de plásticos.</p>
+                </div>
+                <div class="objetivo-item">
+                    <h3>3. Enfrentar el problema del sargazo</h3>
+                    <p>Buscamos soluciones científicas y sostenibles para evitar que el exceso de sargazo impacte el ecosistema y la economía local.</p>
+                </div>
+            </div>
+            <article class="ong-info">
+                <p>Las ONG como Greenpeace, WWF y Pronatura son fundamentales. Su experiencia y recursos permiten desarrollar estrategias efectivas, programas de educación y restauración ecológica para garantizar que los recursos naturales de Mahahual se conserven para futuras generaciones.</p>
+            </article>
+        </section>
+
+        <!-- Sección Carrusel (Cuadrícula Interactiva) -->
+        <section id="carrusel" class="section">
+            <h2>Carrusel de imágenes</h2>
+            <div class="image-grid">
+                <img src="img/imagen1.jpg" alt="Mahahual 1" class="gallery-img">
+                <img src="img/imagen2.jpg" alt="Mahahual 2" class="gallery-img">
+                <img src="img/imagen3.jpg" alt="Mahahual 3" class="gallery-img">
+                <img src="img/imagen4.jpg" alt="Mahahual 4" class="gallery-img">
+                <img src="img/imagen5.jpg" alt="Mahahual 5" class="gallery-img">
+                <img src="img/imagen6.jpg" alt="Mahahual 6" class="gallery-img">
+            </div>
+        </section>
+
+        <!-- Sección Petición -->
+        <section id="peticion" class="section">
+            <a href="https://www.change.org/p/claudiashein-salvemos-mahahual-detengamos-el-proyecto-destructivo-de-royal" target="_blank" class="peticion-btn">Firma la petición</a>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contacto" class="section">
+            <h2>Contacto</h2>
+            <p>Contáctenos o Encuentra más información en:</p>
+            <p><strong>TikTok:</strong> @salvemos.mahahual1, @mahahual1</p>
+            <p><strong>Instagram:</strong> @salvemos_mahahual, @mahahual1</p>
+        </section>
+    </main>
+
+    <!-- Modal para ver imagen grande -->
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="img-modal">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

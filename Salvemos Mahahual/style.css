@@ -1,0 +1,163 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+header {
+    background: #004d40;
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+.nav-btn {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.section {
+    padding: 100px 20px 60px;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+/* Estilo Alerta */
+.alerta-titulo {
+    font-size: 4rem;
+    color: #d32f2f;
+    text-transform: uppercase;
+    font-weight: 900;
+    margin-bottom: 0;
+    letter-spacing: -2px;
+}
+
+.subtitulo-emocional {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 2rem;
+}
+
+/* Cuadrícula de Imágenes */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.5s ease;
+}
+
+/* Botón Petición */
+.peticion-btn {
+    background: #d32f2f;
+    color: white;
+    padding: 20px 40px;
+    font-size: 1.5rem;
+    text-decoration: none;
+    border-radius: 50px;
+    display: inline-block;
+    transition: transform 0.3s ease, background 0.3s;
+}
+
+.peticion-btn:hover {
+    background: #b71c1c;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 80%;
+    max-height: 80%;
+    margin-top: 5%;
+}
+
+.close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+/* Estilos específicos para el fondo de Presentación */
+.hero-fondo {
+    background-image: url('img/playa-fondo.jpg'); /* Asegúrate de tener esta imagen */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Efecto Parallax opcional */
+    min-height: 100vh; /* Para que ocupe toda la pantalla al inicio */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 !important; /* Quitamos padding para que el overlay cubra todo */
+}
+
+/* Capa oscura para que el texto resalte sobre la imagen */
+.overlay {
+    background-color: rgba(0, 0, 0, 0.5); /* Filtro oscuro al 50% */
+    color: white;
+    width: 100%;
+    height: 100%;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Ajustamos colores para que contrasten con el fondo oscuro */
+.hero-fondo .alerta-titulo {
+    color: #ff3d00; /* Un rojo más vibrante para resaltar */
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+}
+
+.hero-fondo .subtitulo-emocional {
+    color: #fff;
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.8);
+}
+
+.texto-presentacion {
+    max-width: 700px;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
